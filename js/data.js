@@ -3,9 +3,9 @@
 
 const portfolioData = {
     // --- Global Settings ---
-    profileName: "Firstname Lastname",
-    contactEmail: "email@example.com",
-    linkedinUrl: "#",
+    profileName: "Mehedi Hasan",
+    contactEmail: "mh3338938@gmail.com",
+    linkedinUrl: "https://www.linkedin.com/in/mehedimedai/",
     githubUrl: "#",
     googleScholarUrl: "#",
     cvFileName: "europass-cv.pdf", // Ensure this file exists in the 'cv' folder
