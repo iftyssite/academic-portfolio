@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Academic Portfolio</title>
+    <meta name="description" content="Academic portfolio and research interests.">
+    <!-- Google Fonts: Inter for headings, Roboto for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+    <!-- GDPR Cookie Consent Banner -->
+    <div id="cookie-consent-banner" class="cookie-banner hidden">
+        <div class="cookie-content">
+            <p>We use essential cookies to ensure the basic functionality of the website. No personal tracking data is collected without your consent. <a href="privacy-policy.html">Learn more</a>.</p>
+            <div class="cookie-buttons">
+                <button id="accept-cookies" class="btn btn-primary">Accept All</button>
+                <button id="decline-cookies" class="btn btn-secondary">Decline Optional</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" class="dynamic-name">Name</a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#journey">The Journey</a></li>
+                    <li><a href="projects.html">Projects & Research</a></li>
+                    <li><a href="#" class="dynamic-cv" target="_blank" download>Europass CV</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="about" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <h1 id="hero-headline">Headline</h1>
+                    <p class="subtitle" id="hero-subtitle">Subtitle</p>
+                    <p id="hero-description">Description</p>
+                    <div class="hero-cta">
+                        <a href="projects.html" class="btn btn-primary">Explore My Work</a>
+                        <a href="#" class="btn btn-secondary dynamic-cv" target="_blank" download>Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <img id="hero-img" src="" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Journey (Timeline) Section -->
+        <section id="journey" class="journey-section bg-light">
+            <div class="container">
+                <h2 class="section-title">The Journey</h2>
+                <div class="timeline" id="timeline-container">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Brief Visual Gallery Snippet -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Professional Gallery</h2>
+                <p class="section-desc">Snapshots of my academic journey, from fieldwork to conferences.</p>
+                <div class="gallery-grid" id="gallery-container">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-contact">
+                <h2>Get in Touch</h2>
+                <p>I am always open to discussing research opportunities, collaborations, or sharing insights.</p>
+                <a href="#" class="contact-email" id="footer-email">email@example.com</a>
+                <div class="social-links" id="social-container">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+            
+            <div class="footer-form">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <!-- GDPR Consent Checkbox -->
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="gdpr-consent" name="gdpr-consent" required>
+                        <label for="gdpr-consent">I consent to having this website store my submitted information so they can respond to my inquiry. See our <a href="privacy-policy.html">Privacy Policy</a>.</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <span class="dynamic-name">Name</span>. All rights reserved.</p>
+            <p><a href="privacy-policy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <!-- Load data first, then main logic -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

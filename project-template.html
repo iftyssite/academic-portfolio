@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Project Title | Portfolio</title>
+    <meta name="description" content="Detailed overview of the research project.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .project-hero {
+            background-color: var(--primary-blue);
+            color: var(--background-white);
+            padding: var(--space-xl) 0;
+            text-align: center;
+        }
+        
+        .project-hero h1 {
+            color: var(--background-white);
+            margin-bottom: var(--space-sm);
+        }
+
+        .project-details {
+            max-width: 800px;
+            margin: var(--space-xl) auto;
+        }
+
+        .project-metadata {
+            display: flex;
+            gap: var(--space-lg);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: var(--space-md);
+            margin-bottom: var(--space-lg);
+        }
+
+        .meta-item strong {
+            display: block;
+            font-family: var(--font-heading);
+            color: var(--primary-blue);
+        }
+
+        .project-section {
+            margin-bottom: var(--space-lg);
+        }
+
+        .project-section h2 {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: var(--space-sm);
+            margin-bottom: var(--space-md);
+        }
+
+        .project-visuals img {
+            border-radius: var(--radius-md);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .project-links {
+            margin-top: var(--space-xl);
+            display: flex;
+            gap: var(--space-md);
+        }
+    </style>
+</head>
+<body data-page="project-detail">
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" class="dynamic-name">Name</a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#journey">The Journey</a></li>
+                    <li><a href="projects.html" style="color: var(--primary-blue);">Projects & Research</a></li>
+                    <li><a href="#" class="dynamic-cv" target="_blank" download>Europass CV</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="project-hero">
+            <div class="container">
+                <h1 id="proj-title">Loading...</h1>
+                <p class="subtitle" id="proj-subtitle">Please wait</p>
+            </div>
+        </section>
+
+        <section class="container project-details">
+            
+            <div class="project-metadata">
+                <div class="meta-item">
+                    <strong>My Role</strong>
+                    <span id="proj-role">...</span>
+                </div>
+                <div class="meta-item">
+                    <strong>Timeline</strong>
+                    <span id="proj-timeline">...</span>
+                </div>
+                <div class="meta-item">
+                    <strong>Type</strong>
+                    <span id="proj-type">...</span>
+                </div>
+            </div>
+
+            <div class="project-section">
+                <h2>1. Purpose & Objective</h2>
+                <p id="proj-purpose">...</p>
+            </div>
+
+            <div class="project-section">
+                <h2>2. Methodology</h2>
+                <div id="proj-methodology">...</div>
+            </div>
+
+            <div class="project-section project-visuals">
+                <h2>3. Analysis & Visuals</h2>
+                <img id="proj-img" src="" alt="">
+                <p class="caption" id="proj-caption">...</p>
+            </div>
+
+            <div class="project-section">
+                <h2>4. Final Outcomes</h2>
+                <p id="proj-outcomes">...</p>
+            </div>
+
+            <div class="project-links">
+                <a href="#" class="btn btn-primary" id="proj-github" target="_blank" rel="noopener noreferrer">View Source Code (GitHub)</a>
+                <a href="#" class="btn btn-secondary" id="proj-osf" target="_blank" rel="noopener noreferrer">View Dataset (OSF)</a>
+                <a href="projects.html" class="btn btn-secondary" style="border:none; text-decoration: underline;">&larr; Back to Projects</a>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-contact">
+                <h2>Get in Touch</h2>
+                <p>I am always open to discussing research opportunities, collaborations, or sharing insights.</p>
+                <a href="#" class="contact-email" id="footer-email">email@example.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <span class="dynamic-name">Name</span>. All rights reserved.</p>
+            <p><a href="privacy-policy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <!-- Load data first, then main logic -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

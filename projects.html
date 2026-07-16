@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Projects & Research | Portfolio</title>
+    <meta name="description" content="Portfolio of academic projects and research.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        /* Specific styles for Projects overview */
+        .projects-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+        
+        .clusters-container {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xxl);
+        }
+
+        .cluster-title {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: var(--space-sm);
+            margin-bottom: var(--space-lg);
+            color: var(--primary-blue);
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            background: var(--background-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .project-img {
+            height: 200px;
+            background-color: var(--border-color);
+        }
+        
+        .project-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .project-info {
+            padding: var(--space-md);
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .project-info h3 {
+            margin-bottom: var(--space-sm);
+            font-size: 1.25rem;
+        }
+
+        .project-info p {
+            color: var(--light-text);
+            font-size: 0.95rem;
+            margin-bottom: var(--space-md);
+            flex-grow: 1;
+        }
+
+        @media (min-width: 768px) {
+            .projects-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: var(--space-lg);
+            }
+        }
+        @media (min-width: 1024px) {
+            .projects-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body data-page="projects">
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" class="dynamic-name">Name</a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#journey">The Journey</a></li>
+                    <li><a href="projects.html" style="color: var(--primary-blue);">Projects & Research</a></li>
+                    <li><a href="#" class="dynamic-cv" target="_blank" download>Europass CV</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container bg-light" style="padding-top: var(--space-xl); padding-bottom: var(--space-xl); border-radius: var(--radius-md); margin-top: var(--space-lg);">
+            <div class="projects-header">
+                <h1>Projects & Research Portfolio</h1>
+                <p class="subtitle">A curated selection of my academic work, clustered by thematic areas.</p>
+            </div>
+
+            <div class="clusters-container" id="clusters-container">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-contact">
+                <h2>Get in Touch</h2>
+                <p>I am always open to discussing research opportunities, collaborations, or sharing insights.</p>
+                <a href="#" class="contact-email" id="footer-email">email@example.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <span class="dynamic-name">Name</span>. All rights reserved.</p>
+            <p><a href="privacy-policy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <!-- Load data first, then main logic -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
