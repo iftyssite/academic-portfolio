@@ -14,7 +14,7 @@ const portfolioData = {
     heroHeadline: "Aspiring Researcher in [Your Field]",
     heroSubtitle: "Exploring the intersection of [Topic A] and [Topic B] to solve [Specific Problem].",
     heroDescription: "Welcome to my digital headquarters. I am a dedicated researcher with a passion for uncovering new insights in [Your Field]. My work spans across [Methodology 1] and [Methodology 2], focusing on driving sustainable and innovative solutions.",
-    heroImage: "images/profile-placeholder.jpg",
+    heroImage: "images/profile.jpg",
     heroImageAlt: "Firstname Lastname Professional Headshot",
 
     // --- Home Page: The Journey (Timeline) ---
